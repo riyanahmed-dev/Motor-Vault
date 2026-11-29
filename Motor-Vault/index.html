@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MotorVault Pakistan | Buy & Sell Cars & Bikes</title>
+
+    <meta name="description"
+        content="MotorVault Pakistan is a premium marketplace for buying and selling new and used cars, bikes and superbikes.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-logo">MOTOR<span>VAULT</span></div>
+        <div class="loader-line">
+            <div></div>
+        </div>
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header" id="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                MOTOR<span>VAULT</span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#vehicles" class="nav-link">Vehicles</a>
+                <a href="#price-guide" class="nav-link">Price Guide</a>
+                <a href="#sell" class="nav-link">Sell Vehicle</a>
+                <a href="#compare" class="nav-link">Compare</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="favorite-nav-btn" id="favoriteNavBtn" aria-label="Open saved vehicles">
+                    <span aria-hidden="true">♡</span>
+                    <small id="favoriteCount">0</small>
+                </button>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MOBILE SIDEBAR -->
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+
+            <a href="#home" class="logo">
+                MOTOR<span>VAULT</span>
+            </a>
+
+            <button class="sidebar-close" id="sidebarClose" aria-label="Close menu">
+                ×
+            </button>
+
+        </div>
+
+        <div class="sidebar-links">
+
+            <a href="#home">Home</a>
+            <a href="#vehicles">Vehicles</a>
+            <a href="#price-guide">Price Guide</a>
+            <a href="#sell">Sell Vehicle</a>
+            <a href="#compare">Compare</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <p>Premium automotive marketplace for Pakistan.</p>
+
+            <a href="tel:+923001234567">+92 300 1234567</a>
+            <a href="mailto:info@motorvault.pk">info@motorvault.pk</a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- HERO -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-background"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-label reveal">
+                    PAKISTAN'S PREMIUM VEHICLE MARKETPLACE
+                </div>
+
+                <h1 class="reveal">
+                    FIND YOUR
+                    <span>NEXT MACHINE.</span>
+                </h1>
+
+                <p class="hero-description reveal">
+                    Discover cars, motorcycles and high-performance machines
+                    from trusted sellers across Pakistan.
+                </p>
+
+                <div class="hero-buttons reveal">
+
+                    <a href="#vehicles" class="btn btn-primary">
+                        Explore Vehicles
+                        <span>→</span>
+                    </a>
+
+                    <a href="#sell" class="btn btn-outline">
+                        Sell Your Vehicle
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO SEARCH -->
+
+            <div class="hero-search reveal">
+
+                <div class="search-title">
+                    <span>SEARCH THE MARKETPLACE</span>
+                </div>
+
+                <div class="search-grid">
+
+                    <div class="search-field search-main">
+
+                        <label>Search</label>
+
+                        <input
+                            type="text"
+                            id="heroSearch"
+                            placeholder="Honda Civic, Yamaha YBR, BMW S1000RR..."
+                        >
+
+                    </div>
+
+                    <div class="search-field">
+
+                        <label>Type</label>
+
+                        <select id="heroType">
+
+                            <option value="all">All Vehicles</option>
+                            <option value="car">Cars</option>
+                            <option value="bike">Bikes</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="search-field">
+
+                        <label>Location</label>
+
+                        <select id="heroLocation">
+
+                            <option value="all">All Pakistan</option>
+                            <option value="Karachi">Karachi</option>
+                            <option value="Lahore">Lahore</option>
+                            <option value="Islamabad">Islamabad</option>
+                            <option value="Rawalpindi">Rawalpindi</option>
+                            <option value="Faisalabad">Faisalabad</option>
+
+                        </select>
+
+                    </div>
+
+                    <button class="search-button" id="heroSearchBtn">
+                        SEARCH
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+
+        <section class="section categories-section">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">EXPLORE THE MARKET</span>
+
+                <h2>
+                    Choose Your
+                    <span>Machine.</span>
+                </h2>
+
+                <p>
+                    From practical everyday vehicles to machines built for
+                    performance, discover what the Pakistani automotive market has to offer.
+                </p>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <article class="category-card category-car reveal">
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>01</span>
+
+                        <h3>Cars</h3>
+
+                        <p>
+                            Sedans, SUVs, hatchbacks and luxury automobiles.
+                        </p>
+
+                        <button onclick="filterCategory('car')">
+                            Explore Cars →
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card category-bike reveal">
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>02</span>
+
+                        <h3>Bikes</h3>
+
+                        <p>
+                            Commuters, sports bikes, cruisers and superbikes.
+                        </p>
+
+                        <button onclick="filterCategory('bike')">
+                            Explore Bikes →
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card category-luxury reveal">
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>03</span>
+
+                        <h3>Luxury</h3>
+
+                        <p>
+                            Premium vehicles for those who demand more.
+                        </p>
+
+                        <button onclick="filterLuxury()">
+                            Explore Luxury →
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <article class="category-card category-superbike reveal">
+
+                    <div class="category-overlay"></div>
+
+                    <div class="category-content">
+
+                        <span>04</span>
+
+                        <h3>Super Bikes</h3>
+
+                        <p>
+                            High-performance motorcycles built to perform.
+                        </p>
+
+                        <button onclick="filterSuperBikes()">
+                            Explore Super Bikes →
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- VEHICLES -->
+
+        <section class="section vehicles-section" id="vehicles">
+
+            <div class="section-heading vehicles-heading reveal">
+
+                <div>
+
+                    <span class="eyebrow">MARKETPLACE</span>
+
+                    <h2>
+                        Featured
+                        <span>Vehicles.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Browse selected vehicles from our marketplace.
+                </p>
+
+            </div>
+
+
+            <!-- FILTER BAR -->
+
+            <div class="filter-panel reveal">
+
+                <div class="filter-top">
+
+                    <div class="filter-title">
+                        <span>FILTER VEHICLES</span>
+                        <strong id="resultCount">0 vehicles</strong>
+                    </div>
+
+                    <button class="clear-filters" id="clearFilters">
+                        Reset Filters
+                    </button>
+
+                </div>
+
+
+                <div class="filter-grid">
+
+                    <div class="filter-item">
+
+                        <label>Vehicle Type</label>
+
+                        <select id="filterType">
+
+                            <option value="all">All</option>
+                            <option value="car">Cars</option>
+                            <option value="bike">Bikes</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-item">
+
+                        <label>Brand</label>
+
+                        <select id="filterBrand">
+
+                            <option value="all">All Brands</option>
+                            <option value="Honda">Honda</option>
+                            <option value="Toyota">Toyota</option>
+                            <option value="Suzuki">Suzuki</option>
+                            <option value="Kia">Kia</option>
+                            <option value="Yamaha">Yamaha</option>
+                            <option value="BMW">BMW</option>
+                            <option value="Kawasaki">Kawasaki</option>
+                            <option value="Mercedes">Mercedes-Benz</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-item">
+
+                        <label>Condition</label>
+
+                        <select id="filterCondition">
+
+                            <option value="all">All Conditions</option>
+                            <option value="New">New</option>
+                            <option value="Used">Used</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-item">
+
+                        <label>Location</label>
+
+                        <select id="filterLocation">
+
+                            <option value="all">All Locations</option>
+                            <option value="Karachi">Karachi</option>
+                            <option value="Lahore">Lahore</option>
+                            <option value="Islamabad">Islamabad</option>
+                            <option value="Rawalpindi">Rawalpindi</option>
+                            <option value="Faisalabad">Faisalabad</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="filter-item">
+
+                        <label>Maximum Price</label>
+
+                        <input
+                            type="number"
+                            id="filterPrice"
+                            placeholder="PKR"
+                        >
+
+                    </div>
+
+
+                    <div class="filter-item">
+
+                        <label>Sort By</label>
+
+                        <select id="sortVehicles">
+
+                            <option value="featured">Featured</option>
+                            <option value="newest">Newest</option>
+                            <option value="priceLow">Price: Low → High</option>
+                            <option value="priceHigh">Price: High → Low</option>
+                            <option value="mileage">Lowest Mileage</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- VEHICLE GRID -->
+
+            <div class="vehicle-grid" id="vehicleGrid"></div>
+
+
+            <div class="empty-state" id="emptyState">
+
+                <div class="empty-icon">⌕</div>
+
+                <h3>No vehicles found</h3>
+
+                <p>
+                    Try changing your filters or search criteria.
+                </p>
+
+                <button class="btn btn-primary" onclick="resetFilters()">
+                    Reset Search
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRICE GUIDE -->
+
+        <section class="section price-section" id="price-guide">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">PRICE INTELLIGENCE</span>
+
+                <h2>
+                    Pakistan Vehicle
+                    <span>Price Guide.</span>
+                </h2>
+
+                <p>
+                    Explore sample market prices and compare vehicles before making
+                    your next decision.
+                </p>
+
+            </div>
+
+
+            <div class="price-guide-wrapper reveal">
+
+                <div class="price-controls">
+
+                    <button class="price-tab active" data-price-type="car">
+                        Cars
+                    </button>
+
+                    <button class="price-tab" data-price-type="bike">
+                        Bikes
+                    </button>
+
+                </div>
+
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Vehicle</th>
+                                <th>Year</th>
+                                <th>Variant</th>
+                                <th>Condition</th>
+                                <th>Starting Price</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="priceTable"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-section">
+
+            <div class="stats-background"></div>
+
+            <div class="stats-grid">
+
+                <div class="stat reveal">
+
+                    <strong data-target="5000">0</strong>
+                    <span>VEHICLES LISTED</span>
+
+                </div>
+
+                <div class="stat reveal">
+
+                    <strong data-target="120">0</strong>
+                    <span>BRANDS</span>
+
+                </div>
+
+                <div class="stat reveal">
+
+                    <strong data-target="35">0</strong>
+                    <span>CITIES</span>
+
+                </div>
+
+                <div class="stat reveal">
+
+                    <strong data-target="10000">0</strong>
+                    <span>BUYERS</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="section about-section" id="about">
+
+            <div class="about-grid">
+
+                <div class="about-image reveal">
+
+                    <div class="about-image-overlay"></div>
+
+                    <div class="about-image-text">
+                        EST.
+                        <strong>2026</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="about-content reveal">
+
+                    <span class="eyebrow">
+                        ABOUT MOTORVAULT
+                    </span>
+
+                    <h2>
+                        Built For People
+                        Who Love <span>Machines.</span>
+                    </h2>
+
+                    <p>
+                        MotorVault is designed to make buying and selling vehicles
+                        across Pakistan easier, clearer and more enjoyable.
+                    </p>
+
+                    <p>
+                        Whether you're searching for your first car, upgrading your
+                        daily driver or looking for a high-performance motorcycle,
+                        our marketplace brings the search experience into one place.
+                    </p>
+
+                    <div class="about-points">
+
+                        <div>
+                            <strong>01</strong>
+                            <span>Easy Vehicle Discovery</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>Powerful Search & Filters</span>
+                        </div>
+
+                        <div>
+                            <strong>03</strong>
+                            <span>Transparent Vehicle Information</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMPARE -->
+
+        <section class="section compare-section" id="compare">
+
+            <div class="section-heading reveal">
+
+                <span class="eyebrow">
+                    MAKE THE RIGHT DECISION
+                </span>
+
+                <h2>
+                    Compare Your
+                    <span>Options.</span>
+                </h2>
+
+                <p>
+                    Select vehicles from the marketplace and compare their
+                    specifications side by side.
+                </p>
+
+            </div>
+
+
+            <div class="compare-wrapper reveal" id="compareWrapper">
+
+                <div class="compare-empty">
+
+                    <div class="compare-icon">+</div>
+
+                    <h3>Add vehicles to compare</h3>
+
+                    <p>
+                        Use the Compare button on any vehicle listing.
+                    </p>
+
+                    <a href="#vehicles" class="btn btn-outline">
+                        Browse Vehicles
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SELL -->
+
+        <section class="section sell-section" id="sell">
+
+            <div class="sell-container">
+
+                <div class="sell-intro reveal">
+
+                    <span class="eyebrow">
+                        SELL WITH MOTORVAULT
+                    </span>
+
+                    <h2>
+                        Your Vehicle.
+                        <span>Your Price.</span>
+                    </h2>
+
+                    <p>
+                        Create a professional vehicle listing and connect with
+                        potential buyers across Pakistan.
+                    </p>
+
+                    <div class="sell-benefits">
+
+                        <div>
+                            <span>01</span>
+                            <p>Easy listing creation</p>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <p>Powerful vehicle information</p>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <p>Reach potential buyers</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <form class="vehicle-form reveal" id="vehicleForm">
+
+                    <div class="form-header">
+
+                        <span>CREATE LISTING</span>
+
+                        <h3>Sell Your Vehicle</h3>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label>Vehicle Type *</label>
+
+                            <select id="sellType" required>
+
+                                <option value="">Select Type</option>
+                                <option value="car">Car</option>
+                                <option value="bike">Bike</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Brand *</label>
+
+                            <input
+                                type="text"
+                                id="sellBrand"
+                                placeholder="e.g. Honda"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Model *</label>
+
+                            <input
+                                type="text"
+                                id="sellModel"
+                                placeholder="e.g. Civic"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Year *</label>
+
+                            <input
+                                type="number"
+                                id="sellYear"
+                                min="1950"
+                                max="2026"
+                                placeholder="2026"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Price (PKR) *</label>
+
+                            <input
+                                type="number"
+                                id="sellPrice"
+                                placeholder="8500000"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Mileage (KM) *</label>
+
+                            <input
+                                type="number"
+                                id="sellMileage"
+                                placeholder="15000"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Condition *</label>
+
+                            <select id="sellCondition" required>
+
+                                <option value="">Select Condition</option>
+                                <option value="New">New</option>
+                                <option value="Used">Used</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Location *</label>
+
+                            <select id="sellLocation" required>
+
+                                <option value="">Select City</option>
+                                <option>Karachi</option>
+                                <option>Lahore</option>
+                                <option>Islamabad</option>
+                                <option>Rawalpindi</option>
+                                <option>Faisalabad</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Fuel Type</label>
+
+                            <select id="sellFuel">
+
+                                <option>Petrol</option>
+                                <option>Diesel</option>
+                                <option>Hybrid</option>
+                                <option>Electric</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Transmission</label>
+
+                            <select id="sellTransmission">
+
+                                <option>Automatic</option>
+                                <option>Manual</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group full">
+
+                            <label>Description</label>
+
+                            <textarea
+                                id="sellDescription"
+                                rows="5"
+                                placeholder="Describe your vehicle..."
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="btn btn-primary form-submit" type="submit">
+
+                        Publish Listing
+                        <span>→</span>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-grid">
+
+                <div class="contact-info reveal">
+
+                    <span class="eyebrow">
+                        GET IN TOUCH
+                    </span>
+
+                    <h2>
+                        Let's Talk
+                        <span>Vehicles.</span>
+                    </h2>
+
+                    <p>
+                        Have a question about a listing? Want to sell your vehicle?
+                        Need help finding something? Send us a message.
+                    </p>
+
+
+                    <div class="contact-details">
+
+                        <div class="contact-detail">
+
+                            <span>PHONE</span>
+
+                            <a href="tel:+923001234567">
+                                +92 300 1234567
+                            </a>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <span>EMAIL</span>
+
+                            <a href="mailto:info@motorvault.pk">
+                                info@motorvault.pk
+                            </a>
+
+                        </div>
+
+
+                        <div class="contact-detail">
+
+                            <span>LOCATION</span>
+
+                            <p>
+                                Pakistan
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <form class="contact-form reveal" id="contactForm">
+
+                    <div class="form-group">
+
+                        <label>Your Name *</label>
+
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label>Email *</label>
+
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                placeholder="you@example.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label>Phone</label>
+
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                placeholder="+92"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Subject</label>
+
+                        <input
+                            type="text"
+                            id="contactSubject"
+                            placeholder="How can we help?"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Message *</label>
+
+                        <textarea
+                            id="contactMessage"
+                            rows="7"
+                            placeholder="Write your message..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button class="btn btn-primary" type="submit">
+
+                        Send Message
+                        <span>→</span>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    MOTOR<span>VAULT</span>
+                </a>
+
+                <p>
+                    Pakistan's premium marketplace for cars,
+                    motorcycles and automotive enthusiasts.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Marketplace</h4>
+
+                <a href="#vehicles">Cars</a>
+                <a href="#vehicles">Bikes</a>
+                <a href="#price-guide">Price Guide</a>
+                <a href="#sell">Sell Vehicle</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Company</h4>
+
+                <a href="#about">About</a>
+                <a href="#compare">Compare</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Contact</h4>
+
+                <a href="tel:+923001234567">
+                    +92 300 1234567
+                </a>
+
+                <a href="mailto:info@motorvault.pk">
+                    info@motorvault.pk
+                </a>
+
+                <span>Pakistan</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 MotorVault. All rights reserved.
+            </p>
+
+            <p>
+                Buy. Sell. Discover. Drive.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- VEHICLE MODAL -->
+
+    <div class="modal-overlay" id="vehicleModal">
+
+        <div class="vehicle-modal">
+
+            <button class="modal-close" id="modalClose" aria-label="Close vehicle details">
+                ×
+            </button>
+
+            <div id="modalContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FAVORITES MODAL -->
+
+    <div class="modal-overlay" id="favoritesModal">
+
+        <div class="favorites-modal">
+
+            <button class="modal-close" id="favoritesClose" aria-label="Close saved vehicles">
+                ×
+            </button>
+
+            <div class="modal-heading">
+
+                <span class="eyebrow">
+                    YOUR COLLECTION
+                </span>
+
+                <h2>
+                    Saved <span>Vehicles.</span>
+                </h2>
+
+            </div>
+
+            <div id="favoritesContent"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- TOAST -->
+
+    <div class="toast" id="toast">
+
+        <div class="toast-icon">
+            ✓
+        </div>
+
+        <div>
+            <strong id="toastTitle">
+                Success
+            </strong>
+
+            <p id="toastMessage">
+                Action completed successfully.
+            </p>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
